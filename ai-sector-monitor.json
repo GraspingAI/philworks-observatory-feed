@@ -2,7 +2,7 @@
   "schema": "philworks.observatory-feed/1",
   "kind": "automated_collection_metadata",
   "notice": "Automated collection statistics from public job boards. Not reviewed research findings and not a publication.",
-  "generatedAt": "2026-12-09T06:38:27.046Z",
+  "generatedAt": "2026-12-09T10:25:04.194Z",
   "coveredThrough": "2026-12-09",
   "schedule": {
     "cadence": "daily",
@@ -11,11 +11,11 @@
       "10:17"
     ]
   },
-  "runCount": 68,
+  "runCount": 69,
   "firstSlot": "2026-10-11",
   "lastAttempt": {
     "slot": "2026-12-09",
-    "completedAt": "2026-12-09T06:38:20.370Z",
+    "completedAt": "2026-12-09T10:24:58.880Z",
     "panelVersion": "2026-10-10-provisional-1",
     "collectorVersion": "1.0.1",
     "boards": {
@@ -180,7 +180,7 @@
     {
       "slot": "2026-12-09",
       "status": "partial",
-      "runs": 1,
+      "runs": 2,
       "boardsOk": 27,
       "boards": 29,
       "mainPanelPostings": null,
